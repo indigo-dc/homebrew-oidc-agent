@@ -1,8 +1,8 @@
 class OidcAgent < Formula
   desc "Manage OpenID Connect tokens on the command-line"
   homepage "https://github.com/indigo-dc/oidc-agent"
-  url "https://github.com/indigo-dc/oidc-agent/archive/refs/tags/v5.3.8.tar.gz"
-  sha256 "96d35f2abe3ccbdce8d1a8b4bb1dcb381c0d6c0ee8a51d4ee3d918323b5b4ef7"
+  url "https://github.com/indigo-dc/oidc-agent/archive/refs/tags/v5.3.9.tar.gz"
+  sha256 "c7e28d90c87ccd12f879375c25890f658e2993d8a4839400401d43e67cc58f78"
   license "MIT"
 
   bottle do
