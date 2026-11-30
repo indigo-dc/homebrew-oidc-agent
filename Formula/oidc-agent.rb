@@ -6,9 +6,9 @@ class OidcAgent < Formula
   license "MIT"
 
   bottle do
-    root_url "https://github.com/indigo-dc/homebrew-oidc-agent/releases/download/oidc-agent-5.3.7"
-    sha256 arm64_tahoe:   "94ec847374ec7f4cd9f83e22f793e169165e85ac66c07374062b4ddb98af1703"
-    sha256 arm64_sequoia: "1bcc47a1c4eab9acce58c0271bb3ec67d2e8da51298fbe3914032e464c9356d0"
+    root_url "https://github.com/indigo-dc/homebrew-oidc-agent/releases/download/oidc-agent-5.3.8"
+    sha256 arm64_tahoe:   "829a1f896407d640232de36fb130bc6f69e800f6ce5e861713489958365c7f44"
+    sha256 arm64_sequoia: "de9abdcf408b7b7d153e98c4180d9d73506082d8f38eb71d4f48c9478e0c62c2"
   end
 
   depends_on "help2man" => :build
